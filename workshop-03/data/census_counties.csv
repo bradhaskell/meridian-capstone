@@ -1,0 +1,59 @@
+year,state_fips,county_fips,county_name,total_population,median_household_income
+2024,06,001,"Alameda County, California",1649473,129367
+2024,06,003,"Alpine County, California",1616,105521
+2024,06,005,"Amador County, California",41428,88044
+2024,06,007,"Butte County, California",207929,67928
+2024,06,009,"Calaveras County, California",46248,78647
+2024,06,011,"Colusa County, California",21984,75672
+2024,06,013,"Contra Costa County, California",1165012,127229
+2024,06,015,"Del Norte County, California",27107,67058
+2024,06,017,"El Dorado County, California",192662,108845
+2024,06,019,"Fresno County, California",1016725,74201
+2024,06,021,"Glenn County, California",28494,67139
+2024,06,023,"Humboldt County, California",134541,61160
+2024,06,025,"Imperial County, California",180202,57681
+2024,06,027,"Inyo County, California",18739,73991
+2024,06,029,"Kern County, California",915075,70210
+2024,06,031,"Kings County, California",153298,70995
+2024,06,033,"Lake County, California",68152,60621
+2024,06,035,"Lassen County, California",30356,67403
+2024,06,037,"Los Angeles County, California",9808667,90112
+2024,06,039,"Madera County, California",160940,76627
+2024,06,041,"Marin County, California",257969,149091
+2024,06,043,"Mariposa County, California",17082,68412
+2024,06,045,"Mendocino County, California",90244,68092
+2024,06,047,"Merced County, California",290201,65510
+2024,06,049,"Modoc County, California",8600,59455
+2024,06,051,"Mono County, California",13148,99415
+2024,06,053,"Monterey County, California",437613,97230
+2024,06,055,"Napa County, California",134869,111471
+2024,06,057,"Nevada County, California",102481,89882
+2024,06,059,"Orange County, California",3165820,116289
+2024,06,061,"Placer County, California",419156,115998
+2024,06,063,"Plumas County, California",19423,66031
+2024,06,065,"Riverside County, California",2478600,93074
+2024,06,067,"Sacramento County, California",1594006,92175
+2024,06,069,"San Benito County, California",67290,114394
+2024,06,071,"San Bernardino County, California",2197104,85478
+2024,06,073,"San Diego County, California",3288774,106268
+2024,06,075,"San Francisco County, California",830235,140970
+2024,06,077,"San Joaquin County, California",797334,92179
+2024,06,079,"San Luis Obispo County, California",281555,97446
+2024,06,081,"San Mateo County, California",742340,158855
+2024,06,083,"Santa Barbara County, California",443701,98161
+2024,06,085,"Santa Clara County, California",1902047,164281
+2024,06,087,"Santa Cruz County, California",264926,111093
+2024,06,089,"Shasta County, California",181436,72636
+2024,06,091,"Sierra County, California",2746,63355
+2024,06,093,"Siskiyou County, California",43466,59095
+2024,06,095,"Solano County, California",451918,100401
+2024,06,097,"Sonoma County, California",485040,104674
+2024,06,099,"Stanislaus County, California",553990,81468
+2024,06,101,"Sutter County, California",98857,79704
+2024,06,103,"Tehama County, California",65167,63784
+2024,06,105,"Trinity County, California",15860,53002
+2024,06,107,"Tulare County, California",478693,71300
+2024,06,109,"Tuolumne County, California",54498,77404
+2024,06,111,"Ventura County, California",837469,109797
+2024,06,113,"Yolo County, California",220564,91752
+2024,06,115,"Yuba County, California",84507,76373
